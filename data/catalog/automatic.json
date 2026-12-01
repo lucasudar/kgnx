@@ -1843,5 +1843,29 @@
     "automated": true,
     "selected_at": "2026-11-28T13:10:13+00:00",
     "selection_reason": "proven · updated 1d ago · 12 contributors · 100 releases"
+  },
+  {
+    "slug": "omnilogue",
+    "name": "omnilogue",
+    "repo": "jhlee0409/omnilogue",
+    "kind": "app",
+    "pitch": "Desktop app and web server to browse, search and analyze your AI coding assistant history — Claude Code, Codex CLI, GitHub Copilot, Gemini CLI, Cursor, OpenCode and more. 100% offline.",
+    "platforms": [
+      "Desktop"
+    ],
+    "categories": [
+      "AI",
+      "Developer tools",
+      "Terminal"
+    ],
+    "traits": [
+      "Open source",
+      "Actively maintained",
+      "Tests + CI"
+    ],
+    "get_url": "https://github.com/jhlee0409/omnilogue",
+    "automated": true,
+    "selected_at": "2026-12-01T22:46:43+00:00",
+    "selection_reason": "proven · updated 1d ago · 72 contributors · 61 releases"
   }
 ]
