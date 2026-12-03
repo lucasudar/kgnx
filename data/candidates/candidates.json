@@ -1,45 +1,8 @@
 {
-  "generated_at": "2026-12-01T22:46:43+00:00",
-  "screened": 117,
-  "published_already": 137,
+  "generated_at": "2026-12-03T03:56:27+00:00",
+  "screened": 113,
+  "published_already": 138,
   "proposals": [
-    {
-      "kind": "app",
-      "repo": "jhlee0409/omnilogue",
-      "suggested_slug": "omnilogue",
-      "upstream_description": "Desktop app and web server to browse, search and analyze your AI coding assistant history — Claude Code, Codex CLI, GitHub Copilot, Gemini CLI, Cursor, OpenCode and more. 100% offline.",
-      "language": "TypeScript",
-      "topics": [
-        "ai-coding-assistant",
-        "chat-history",
-        "claude",
-        "claude-code",
-        "codex",
-        "conversation-history",
-        "copilot-cli",
-        "cursor"
-      ],
-      "stars": 2345,
-      "stars_per_day": 4.5,
-      "age_days": 521,
-      "last_push_days": 1,
-      "contributors": 72,
-      "releases": 61,
-      "commits": 1538,
-      "has_tests": true,
-      "has_ci": true,
-      "has_license": true,
-      "maturity": "proven",
-      "url": "https://github.com/jhlee0409/omnilogue",
-      "needs": [
-        "pitch",
-        "platforms",
-        "categories",
-        "traits",
-        "install",
-        "get_url"
-      ]
-    },
     {
       "kind": "cli",
       "repo": "made-in-common/taze",
@@ -51,10 +14,10 @@
         "dependencies",
         "updates"
       ],
-      "stars": 4301,
+      "stars": 4303,
       "stars_per_day": 1.85,
-      "age_days": 2323,
-      "last_push_days": 6,
+      "age_days": 2324,
+      "last_push_days": 8,
       "contributors": 82,
       "releases": 99,
       "commits": 500,
