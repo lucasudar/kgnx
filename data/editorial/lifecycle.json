@@ -714,10 +714,10 @@
     "generation": 1
   },
   "sad": {
-    "status": "active",
+    "status": "archived",
     "published_at": "2026-11-03T12:00:43+00:00",
     "active_until": "2026-12-03T12:00:43+00:00",
-    "archived_at": null,
+    "archived_at": "2026-12-04T05:19:52+00:00",
     "generation": 1
   },
   "sanebar": {
