@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T13:27:52+00:00",
-  "screened": 115,
+  "generated_at": "2026-12-06T13:38:34+00:00",
+  "screened": 114,
   "published_already": 138,
   "proposals": [
     {
@@ -16,8 +16,8 @@
       ],
       "stars": 4305,
       "stars_per_day": 1.85,
-      "age_days": 2327,
-      "last_push_days": 10,
+      "age_days": 2328,
+      "last_push_days": 11,
       "contributors": 82,
       "releases": 99,
       "commits": 500,

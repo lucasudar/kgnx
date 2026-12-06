@@ -742,10 +742,10 @@
     "generation": 1
   },
   "self-host": {
-    "status": "active",
+    "status": "archived",
     "published_at": "2026-11-06T12:11:46+00:00",
     "active_until": "2026-12-06T12:11:46+00:00",
-    "archived_at": null,
+    "archived_at": "2026-12-06T13:38:34+00:00",
     "generation": 1
   },
   "sponsorblock": {
