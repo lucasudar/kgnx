@@ -1,6 +1,31 @@
 {
-  "generated_at": "2026-12-07T15:36:02+00:00",
-  "new_count": 0,
-  "new_tools": [],
-  "automatic_total": 80
+  "generated_at": "2026-12-08T15:37:47+00:00",
+  "new_count": 1,
+  "new_tools": [
+    {
+      "slug": "valet",
+      "name": "valet",
+      "repo": "askvalet/valet",
+      "kind": "service",
+      "pitch": "Talk to your homelab. A self-hosted, open-source, AI-native homepage.",
+      "platforms": [
+        "Self-hosted",
+        "Docker"
+      ],
+      "categories": [
+        "AI",
+        "Self-hosted"
+      ],
+      "traits": [
+        "Open source",
+        "Actively maintained",
+        "Tests + CI"
+      ],
+      "get_url": "https://github.com/askvalet/valet",
+      "automated": true,
+      "selected_at": "2026-12-08T15:37:47+00:00",
+      "selection_reason": "proven · updated 1d ago · 3 contributors · 24 releases"
+    }
+  ],
+  "automatic_total": 81
 }
