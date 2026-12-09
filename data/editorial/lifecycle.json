@@ -825,6 +825,13 @@
     "archived_at": "2026-09-24T09:21:50+00:00",
     "generation": 1
   },
+  "tendedero": {
+    "status": "active",
+    "published_at": "2026-12-09T17:59:53+00:00",
+    "active_until": "2027-01-08T17:59:53+00:00",
+    "archived_at": null,
+    "generation": 1
+  },
   "time-tracker-4-browser": {
     "status": "archived",
     "published_at": "2026-09-28T11:00:14+00:00",

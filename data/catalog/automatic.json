@@ -1891,5 +1891,28 @@
     "automated": true,
     "selected_at": "2026-12-08T15:37:47+00:00",
     "selection_reason": "proven · updated 1d ago · 3 contributors · 24 releases"
+  },
+  {
+    "slug": "tendedero",
+    "name": "tendedero",
+    "repo": "alejandrobujan/tendedero",
+    "kind": "app",
+    "pitch": "Capture it. Copy it. Hang it all out to dry. A tiny native macOS app that hangs every screenshot, and anything you copy, on a line at the top of your screen, and finds any word on it.",
+    "platforms": [
+      "macOS"
+    ],
+    "categories": [
+      "Productivity",
+      "Terminal"
+    ],
+    "traits": [
+      "Open source",
+      "Actively maintained",
+      "Tests + CI"
+    ],
+    "get_url": "https://github.com/alejandrobujan/tendedero",
+    "automated": true,
+    "selected_at": "2026-12-09T17:59:53+00:00",
+    "selection_reason": "proven · updated 1d ago · 29 contributors · 16 releases"
   }
 ]
