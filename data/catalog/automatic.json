@@ -1914,5 +1914,30 @@
     "automated": true,
     "selected_at": "2026-12-09T17:59:53+00:00",
     "selection_reason": "proven · updated 1d ago · 29 contributors · 16 releases"
+  },
+  {
+    "slug": "blitz-mac",
+    "name": "blitz-mac",
+    "repo": "blitzdotdev/blitz-mac",
+    "kind": "app",
+    "pitch": "Native macOS App Store Connect tool with MCP. Submit iOS apps to App Store with AI agents",
+    "platforms": [
+      "macOS",
+      "iOS"
+    ],
+    "categories": [
+      "AI",
+      "Developer tools",
+      "Terminal"
+    ],
+    "traits": [
+      "Open source",
+      "Actively maintained",
+      "Tests + CI"
+    ],
+    "get_url": "https://github.com/blitzdotdev/blitz-mac",
+    "automated": true,
+    "selected_at": "2026-12-10T19:49:21+00:00",
+    "selection_reason": "proven · updated 2d ago · 3 contributors · 16 releases"
   }
 ]

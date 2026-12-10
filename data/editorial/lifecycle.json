@@ -125,6 +125,13 @@
     "archived_at": "2026-10-23T09:24:47+00:00",
     "generation": 1
   },
+  "blitz-mac": {
+    "status": "active",
+    "published_at": "2026-12-10T19:49:21+00:00",
+    "active_until": "2027-01-09T19:49:21+00:00",
+    "archived_at": null,
+    "generation": 1
+  },
   "browser_extension": {
     "status": "archived",
     "published_at": "2026-10-14T09:34:51+00:00",
@@ -623,10 +630,10 @@
     "generation": 1
   },
   "pagekin": {
-    "status": "active",
+    "status": "archived",
     "published_at": "2026-11-10T12:44:33+00:00",
     "active_until": "2026-12-10T12:44:33+00:00",
-    "archived_at": null,
+    "archived_at": "2026-12-10T19:49:21+00:00",
     "generation": 1
   },
   "panel": {
