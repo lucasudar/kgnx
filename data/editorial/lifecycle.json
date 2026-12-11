@@ -161,10 +161,10 @@
     "generation": 1
   },
   "cartcut": {
-    "status": "active",
+    "status": "archived",
     "published_at": "2026-11-11T11:56:41+00:00",
     "active_until": "2026-12-11T11:56:41+00:00",
-    "archived_at": null,
+    "archived_at": "2026-12-11T21:00:21+00:00",
     "generation": 1
   },
   "cc-haha": {
@@ -522,6 +522,13 @@
     "published_at": "2026-09-10T09:00:01+00:00",
     "active_until": "2026-10-10T09:00:01+00:00",
     "archived_at": "2026-10-10T10:40:05+00:00",
+    "generation": 1
+  },
+  "minisim": {
+    "status": "active",
+    "published_at": "2026-12-11T21:00:21+00:00",
+    "active_until": "2027-01-10T21:00:21+00:00",
+    "archived_at": null,
     "generation": 1
   },
   "mlx-serve": {

@@ -1939,5 +1939,29 @@
     "automated": true,
     "selected_at": "2026-12-10T19:49:21+00:00",
     "selection_reason": "proven · updated 2d ago · 3 contributors · 16 releases"
+  },
+  {
+    "slug": "minisim",
+    "name": "MiniSim",
+    "repo": "okwasniewski/MiniSim",
+    "kind": "app",
+    "pitch": "MacOS menu bar app for launching iOS  and Android 🤖 emulators",
+    "platforms": [
+      "macOS",
+      "Android",
+      "iOS"
+    ],
+    "categories": [
+      "Developer tools"
+    ],
+    "traits": [
+      "Open source",
+      "Actively maintained",
+      "Tests + CI"
+    ],
+    "get_url": "https://github.com/okwasniewski/MiniSim",
+    "automated": true,
+    "selected_at": "2026-12-11T21:00:21+00:00",
+    "selection_reason": "proven · updated 4d ago · 10 contributors · 21 releases"
   }
 ]

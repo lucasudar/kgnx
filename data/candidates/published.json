@@ -1,32 +1,31 @@
 {
-  "generated_at": "2026-12-10T19:49:21+00:00",
+  "generated_at": "2026-12-11T21:00:21+00:00",
   "new_count": 1,
   "new_tools": [
     {
-      "slug": "blitz-mac",
-      "name": "blitz-mac",
-      "repo": "blitzdotdev/blitz-mac",
+      "slug": "minisim",
+      "name": "MiniSim",
+      "repo": "okwasniewski/MiniSim",
       "kind": "app",
-      "pitch": "Native macOS App Store Connect tool with MCP. Submit iOS apps to App Store with AI agents",
+      "pitch": "MacOS menu bar app for launching iOS  and Android 🤖 emulators",
       "platforms": [
         "macOS",
+        "Android",
         "iOS"
       ],
       "categories": [
-        "AI",
-        "Developer tools",
-        "Terminal"
+        "Developer tools"
       ],
       "traits": [
         "Open source",
         "Actively maintained",
         "Tests + CI"
       ],
-      "get_url": "https://github.com/blitzdotdev/blitz-mac",
+      "get_url": "https://github.com/okwasniewski/MiniSim",
       "automated": true,
-      "selected_at": "2026-12-10T19:49:21+00:00",
-      "selection_reason": "proven · updated 2d ago · 3 contributors · 16 releases"
+      "selected_at": "2026-12-11T21:00:21+00:00",
+      "selection_reason": "proven · updated 4d ago · 10 contributors · 21 releases"
     }
   ],
-  "automatic_total": 83
+  "automatic_total": 84
 }
