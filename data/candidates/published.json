@@ -1,31 +1,30 @@
 {
-  "generated_at": "2026-12-11T21:00:21+00:00",
+  "generated_at": "2026-12-12T19:46:04+00:00",
   "new_count": 1,
   "new_tools": [
     {
-      "slug": "minisim",
-      "name": "MiniSim",
-      "repo": "okwasniewski/MiniSim",
+      "slug": "pastebarapp",
+      "name": "PasteBarApp",
+      "repo": "PasteBar/PasteBarApp",
       "kind": "app",
-      "pitch": "MacOS menu bar app for launching iOS  and Android 🤖 emulators",
+      "pitch": "PasteBar - Limitless, Free Clipboard Manager for Mac and Windows",
       "platforms": [
-        "macOS",
-        "Android",
-        "iOS"
+        "Windows"
       ],
       "categories": [
-        "Developer tools"
+        "Productivity",
+        "Terminal"
       ],
       "traits": [
         "Open source",
         "Actively maintained",
         "Tests + CI"
       ],
-      "get_url": "https://github.com/okwasniewski/MiniSim",
+      "get_url": "https://github.com/PasteBar/PasteBarApp",
       "automated": true,
-      "selected_at": "2026-12-11T21:00:21+00:00",
-      "selection_reason": "proven · updated 4d ago · 10 contributors · 21 releases"
+      "selected_at": "2026-12-12T19:46:04+00:00",
+      "selection_reason": "proven · updated 1d ago · 9 contributors · 11 releases"
     }
   ],
-  "automatic_total": 84
+  "automatic_total": 85
 }

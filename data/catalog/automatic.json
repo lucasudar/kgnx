@@ -1963,5 +1963,28 @@
     "automated": true,
     "selected_at": "2026-12-11T21:00:21+00:00",
     "selection_reason": "proven · updated 4d ago · 10 contributors · 21 releases"
+  },
+  {
+    "slug": "pastebarapp",
+    "name": "PasteBarApp",
+    "repo": "PasteBar/PasteBarApp",
+    "kind": "app",
+    "pitch": "PasteBar - Limitless, Free Clipboard Manager for Mac and Windows",
+    "platforms": [
+      "Windows"
+    ],
+    "categories": [
+      "Productivity",
+      "Terminal"
+    ],
+    "traits": [
+      "Open source",
+      "Actively maintained",
+      "Tests + CI"
+    ],
+    "get_url": "https://github.com/PasteBar/PasteBarApp",
+    "automated": true,
+    "selected_at": "2026-12-12T19:46:04+00:00",
+    "selection_reason": "proven · updated 1d ago · 9 contributors · 11 releases"
   }
 ]
