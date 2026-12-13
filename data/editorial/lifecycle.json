@@ -188,6 +188,13 @@
     "archived_at": "2026-10-13T11:53:38+00:00",
     "generation": 1
   },
+  "clients": {
+    "status": "active",
+    "published_at": "2026-12-13T19:12:03+00:00",
+    "active_until": "2027-01-12T19:12:03+00:00",
+    "archived_at": null,
+    "generation": 1
+  },
   "competitive-companion": {
     "status": "archived",
     "published_at": "2026-10-02T10:34:04+00:00",

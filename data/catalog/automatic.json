@@ -1986,5 +1986,29 @@
     "automated": true,
     "selected_at": "2026-12-12T19:46:04+00:00",
     "selection_reason": "proven · updated 1d ago · 9 contributors · 11 releases"
+  },
+  {
+    "slug": "clients",
+    "name": "clients",
+    "repo": "bitwarden/clients",
+    "kind": "extension",
+    "pitch": "Bitwarden client apps (web, browser extension, desktop, and cli).",
+    "platforms": [
+      "Firefox",
+      "Chrome"
+    ],
+    "categories": [
+      "Browser",
+      "Terminal"
+    ],
+    "traits": [
+      "Open source",
+      "Actively maintained",
+      "Tests + CI"
+    ],
+    "get_url": "https://github.com/bitwarden/clients",
+    "automated": true,
+    "selected_at": "2026-12-13T19:12:03+00:00",
+    "selection_reason": "proven · updated 1d ago · 423 contributors · 552 releases"
   }
 ]

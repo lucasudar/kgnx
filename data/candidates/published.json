@@ -1,18 +1,19 @@
 {
-  "generated_at": "2026-12-12T19:46:04+00:00",
+  "generated_at": "2026-12-13T19:12:03+00:00",
   "new_count": 1,
   "new_tools": [
     {
-      "slug": "pastebarapp",
-      "name": "PasteBarApp",
-      "repo": "PasteBar/PasteBarApp",
-      "kind": "app",
-      "pitch": "PasteBar - Limitless, Free Clipboard Manager for Mac and Windows",
+      "slug": "clients",
+      "name": "clients",
+      "repo": "bitwarden/clients",
+      "kind": "extension",
+      "pitch": "Bitwarden client apps (web, browser extension, desktop, and cli).",
       "platforms": [
-        "Windows"
+        "Firefox",
+        "Chrome"
       ],
       "categories": [
-        "Productivity",
+        "Browser",
         "Terminal"
       ],
       "traits": [
@@ -20,11 +21,11 @@
         "Actively maintained",
         "Tests + CI"
       ],
-      "get_url": "https://github.com/PasteBar/PasteBarApp",
+      "get_url": "https://github.com/bitwarden/clients",
       "automated": true,
-      "selected_at": "2026-12-12T19:46:04+00:00",
-      "selection_reason": "proven · updated 1d ago · 9 contributors · 11 releases"
+      "selected_at": "2026-12-13T19:12:03+00:00",
+      "selection_reason": "proven · updated 1d ago · 423 contributors · 552 releases"
     }
   ],
-  "automatic_total": 85
+  "automatic_total": 86
 }
