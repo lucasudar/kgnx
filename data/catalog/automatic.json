@@ -2010,5 +2010,27 @@
     "automated": true,
     "selected_at": "2026-12-13T19:12:03+00:00",
     "selection_reason": "proven · updated 1d ago · 423 contributors · 552 releases"
+  },
+  {
+    "slug": "tdl-next",
+    "name": "tdl-next",
+    "repo": "beautifulrem/tdl-next",
+    "kind": "cli",
+    "pitch": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+    "platforms": [
+      "Terminal"
+    ],
+    "categories": [
+      "Terminal"
+    ],
+    "traits": [
+      "Open source",
+      "Actively maintained",
+      "Tests + CI"
+    ],
+    "get_url": "https://github.com/beautifulrem/tdl-next",
+    "automated": true,
+    "selected_at": "2026-12-14T21:02:43+00:00",
+    "selection_reason": "proven · updated 1d ago · 27 contributors · 10 releases"
   }
 ]

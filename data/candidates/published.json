@@ -1,19 +1,17 @@
 {
-  "generated_at": "2026-12-13T19:12:03+00:00",
+  "generated_at": "2026-12-14T21:02:43+00:00",
   "new_count": 1,
   "new_tools": [
     {
-      "slug": "clients",
-      "name": "clients",
-      "repo": "bitwarden/clients",
-      "kind": "extension",
-      "pitch": "Bitwarden client apps (web, browser extension, desktop, and cli).",
+      "slug": "tdl-next",
+      "name": "tdl-next",
+      "repo": "beautifulrem/tdl-next",
+      "kind": "cli",
+      "pitch": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
       "platforms": [
-        "Firefox",
-        "Chrome"
+        "Terminal"
       ],
       "categories": [
-        "Browser",
         "Terminal"
       ],
       "traits": [
@@ -21,11 +19,11 @@
         "Actively maintained",
         "Tests + CI"
       ],
-      "get_url": "https://github.com/bitwarden/clients",
+      "get_url": "https://github.com/beautifulrem/tdl-next",
       "automated": true,
-      "selected_at": "2026-12-13T19:12:03+00:00",
-      "selection_reason": "proven · updated 1d ago · 423 contributors · 552 releases"
+      "selected_at": "2026-12-14T21:02:43+00:00",
+      "selection_reason": "proven · updated 1d ago · 27 contributors · 10 releases"
     }
   ],
-  "automatic_total": 86
+  "automatic_total": 87
 }
