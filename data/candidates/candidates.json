@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T00:28:53+00:00",
-  "screened": 111,
-  "published_already": 145,
+  "generated_at": "2026-12-16T15:28:03+00:00",
+  "screened": 110,
+  "published_already": 146,
   "proposals": [
     {
       "kind": "cli",
@@ -14,9 +14,9 @@
         "dependencies",
         "updates"
       ],
-      "stars": 4306,
+      "stars": 4305,
       "stars_per_day": 1.84,
-      "age_days": 2337,
+      "age_days": 2338,
       "last_push_days": 21,
       "contributors": 81,
       "releases": 99,
@@ -26,43 +26,6 @@
       "has_license": true,
       "maturity": "proven",
       "url": "https://github.com/made-in-common/taze",
-      "needs": [
-        "pitch",
-        "platforms",
-        "categories",
-        "traits",
-        "install",
-        "get_url"
-      ]
-    },
-    {
-      "kind": "service",
-      "repo": "RayLabsHQ/gitea-mirror",
-      "suggested_slug": "gitea-mirror",
-      "upstream_description": "Mirror repositories from GitHub, GitLab, Gitea, Forgejo and Codeberg into your self-hosted Gitea or Forgejo, with issues, pull requests, releases and wikis. Web UI, scheduled syncs, Docker.",
-      "language": "TypeScript",
-      "topics": [
-        "backup",
-        "backup-tool",
-        "codeberg",
-        "docker",
-        "forgejo",
-        "git-backup",
-        "git-mirror",
-        "gitea"
-      ],
-      "stars": 1602,
-      "stars_per_day": 2.78,
-      "age_days": 576,
-      "last_push_days": 1,
-      "contributors": 32,
-      "releases": 226,
-      "commits": 1172,
-      "has_tests": true,
-      "has_ci": true,
-      "has_license": true,
-      "maturity": "proven",
-      "url": "https://github.com/RayLabsHQ/gitea-mirror",
       "needs": [
         "pitch",
         "platforms",
