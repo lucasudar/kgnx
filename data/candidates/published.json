@@ -1,29 +1,32 @@
 {
-  "generated_at": "2026-12-14T21:02:43+00:00",
+  "generated_at": "2026-12-16T00:28:53+00:00",
   "new_count": 1,
   "new_tools": [
     {
-      "slug": "tdl-next",
-      "name": "tdl-next",
-      "repo": "beautifulrem/tdl-next",
-      "kind": "cli",
-      "pitch": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "slug": "gitea-mirror",
+      "name": "gitea-mirror",
+      "repo": "RayLabsHQ/gitea-mirror",
+      "kind": "service",
+      "pitch": "Mirror repositories from GitHub, GitLab, Gitea, Forgejo and Codeberg into your self-hosted Gitea or Forgejo, with issues, pull requests, releases and wikis. Web UI, scheduled syncs, Docker.",
       "platforms": [
-        "Terminal"
+        "Self-hosted",
+        "Docker"
       ],
       "categories": [
-        "Terminal"
+        "Backup",
+        "Developer tools",
+        "Self-hosted"
       ],
       "traits": [
         "Open source",
         "Actively maintained",
         "Tests + CI"
       ],
-      "get_url": "https://github.com/beautifulrem/tdl-next",
+      "get_url": "https://github.com/RayLabsHQ/gitea-mirror",
       "automated": true,
-      "selected_at": "2026-12-14T21:02:43+00:00",
-      "selection_reason": "proven · updated 1d ago · 27 contributors · 10 releases"
+      "selected_at": "2026-12-16T00:28:53+00:00",
+      "selection_reason": "proven · updated 1d ago · 32 contributors · 226 releases"
     }
   ],
-  "automatic_total": 87
+  "automatic_total": 88
 }

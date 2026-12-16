@@ -2032,5 +2032,30 @@
     "automated": true,
     "selected_at": "2026-12-14T21:02:43+00:00",
     "selection_reason": "proven · updated 1d ago · 27 contributors · 10 releases"
+  },
+  {
+    "slug": "gitea-mirror",
+    "name": "gitea-mirror",
+    "repo": "RayLabsHQ/gitea-mirror",
+    "kind": "service",
+    "pitch": "Mirror repositories from GitHub, GitLab, Gitea, Forgejo and Codeberg into your self-hosted Gitea or Forgejo, with issues, pull requests, releases and wikis. Web UI, scheduled syncs, Docker.",
+    "platforms": [
+      "Self-hosted",
+      "Docker"
+    ],
+    "categories": [
+      "Backup",
+      "Developer tools",
+      "Self-hosted"
+    ],
+    "traits": [
+      "Open source",
+      "Actively maintained",
+      "Tests + CI"
+    ],
+    "get_url": "https://github.com/RayLabsHQ/gitea-mirror",
+    "automated": true,
+    "selected_at": "2026-12-16T00:28:53+00:00",
+    "selection_reason": "proven · updated 1d ago · 32 contributors · 226 releases"
   }
 ]
