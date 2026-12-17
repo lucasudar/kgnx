@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-16T15:28:03+00:00",
-  "new_count": 0,
-  "new_tools": [],
-  "automatic_total": 88
+  "generated_at": "2026-12-17T11:01:55+00:00",
+  "new_count": 1,
+  "new_tools": [
+    {
+      "slug": "homedroid",
+      "name": "homedroid",
+      "repo": "sudiptacmd/homedroid",
+      "kind": "service",
+      "pitch": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
+      "platforms": [
+        "Self-hosted"
+      ],
+      "categories": [
+        "Developer tools",
+        "Self-hosted"
+      ],
+      "traits": [
+        "Open source",
+        "Actively maintained",
+        "Tests + CI"
+      ],
+      "get_url": "https://github.com/sudiptacmd/homedroid",
+      "automated": true,
+      "selected_at": "2026-12-17T11:01:55+00:00",
+      "selection_reason": "proven · updated 1d ago · 20 contributors · 29 releases"
+    }
+  ],
+  "automatic_total": 89
 }
