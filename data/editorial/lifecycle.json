@@ -945,10 +945,10 @@
     "generation": 1
   },
   "vimium-c": {
-    "status": "active",
+    "status": "archived",
     "published_at": "2026-11-17T13:34:19+00:00",
     "active_until": "2026-12-17T13:34:19+00:00",
-    "archived_at": null,
+    "archived_at": "2026-12-18T10:38:40+00:00",
     "generation": 1
   },
   "voiceink": {

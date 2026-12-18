@@ -1,44 +1,6 @@
 {
-  "generated_at": "2026-12-17T11:01:55+00:00",
-  "screened": 111,
-  "published_already": 146,
-  "proposals": [
-    {
-      "kind": "service",
-      "repo": "sudiptacmd/homedroid",
-      "suggested_slug": "homedroid",
-      "upstream_description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-server",
-        "cloudflare-tunnel",
-        "home-server",
-        "homelab",
-        "immich",
-        "jellyfin",
-        "llama-cpp"
-      ],
-      "stars": 3884,
-      "stars_per_day": 49.79,
-      "age_days": 78,
-      "last_push_days": 1,
-      "contributors": 20,
-      "releases": 29,
-      "commits": 305,
-      "has_tests": true,
-      "has_ci": true,
-      "has_license": true,
-      "maturity": "proven",
-      "url": "https://github.com/sudiptacmd/homedroid",
-      "needs": [
-        "pitch",
-        "platforms",
-        "categories",
-        "traits",
-        "install",
-        "get_url"
-      ]
-    }
-  ]
+  "generated_at": "2026-12-18T10:38:40+00:00",
+  "screened": 112,
+  "published_already": 147,
+  "proposals": []
 }
