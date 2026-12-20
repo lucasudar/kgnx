@@ -2080,5 +2080,29 @@
     "automated": true,
     "selected_at": "2026-12-17T11:01:55+00:00",
     "selection_reason": "proven · updated 1d ago · 20 contributors · 29 releases"
+  },
+  {
+    "slug": "fast-anything",
+    "name": "fast-anything",
+    "repo": "EL4CTEO/fast-anything",
+    "kind": "cli",
+    "pitch": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+    "platforms": [
+      "Terminal"
+    ],
+    "categories": [
+      "AI",
+      "Developer tools",
+      "Terminal"
+    ],
+    "traits": [
+      "Open source",
+      "Actively maintained",
+      "Tests + CI"
+    ],
+    "get_url": "https://github.com/EL4CTEO/fast-anything",
+    "automated": true,
+    "selected_at": "2026-12-20T10:14:03+00:00",
+    "selection_reason": "proven · updated 1d ago · 29 contributors · 33 releases"
   }
 ]

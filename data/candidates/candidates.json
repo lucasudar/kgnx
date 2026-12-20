@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-19T10:08:13+00:00",
-  "screened": 112,
+  "generated_at": "2026-12-20T10:14:03+00:00",
+  "screened": 109,
   "published_already": 147,
-  "proposals": []
+  "proposals": [
+    {
+      "kind": "cli",
+      "repo": "EL4CTEO/fast-anything",
+      "suggested_slug": "fast-anything",
+      "upstream_description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "benchmark",
+        "claude-code",
+        "claude-code-plugin",
+        "cli",
+        "codex",
+        "developer-tools"
+      ],
+      "stars": 7992,
+      "stars_per_day": 285.43,
+      "age_days": 28,
+      "last_push_days": 1,
+      "contributors": 29,
+      "releases": 33,
+      "commits": 372,
+      "has_tests": true,
+      "has_ci": true,
+      "has_license": true,
+      "maturity": "proven",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "needs": [
+        "pitch",
+        "platforms",
+        "categories",
+        "traits",
+        "install",
+        "get_url"
+      ]
+    }
+  ]
 }
