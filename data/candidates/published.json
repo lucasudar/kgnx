@@ -1,6 +1,29 @@
 {
-  "generated_at": "2026-12-27T11:14:19+00:00",
-  "new_count": 0,
-  "new_tools": [],
-  "automatic_total": 90
+  "generated_at": "2026-12-28T13:18:28+00:00",
+  "new_count": 1,
+  "new_tools": [
+    {
+      "slug": "latest",
+      "name": "Latest",
+      "repo": "mangerlahn/Latest",
+      "kind": "app",
+      "pitch": "A small utility app for macOS that makes sure you know about all the latest updates to the apps you use.",
+      "platforms": [
+        "macOS"
+      ],
+      "categories": [
+        "Productivity"
+      ],
+      "traits": [
+        "Open source",
+        "Actively maintained",
+        "Tests + CI"
+      ],
+      "get_url": "https://github.com/mangerlahn/Latest",
+      "automated": true,
+      "selected_at": "2026-12-28T13:18:28+00:00",
+      "selection_reason": "proven · updated 1d ago · 92 contributors · 32 releases"
+    }
+  ],
+  "automatic_total": 91
 }

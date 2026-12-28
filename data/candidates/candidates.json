@@ -1,8 +1,42 @@
 {
-  "generated_at": "2026-12-27T11:14:18+00:00",
-  "screened": 113,
+  "generated_at": "2026-12-28T13:18:28+00:00",
+  "screened": 111,
   "published_already": 148,
   "proposals": [
+    {
+      "kind": "app",
+      "repo": "mangerlahn/Latest",
+      "suggested_slug": "latest",
+      "upstream_description": "A small utility app for macOS that makes sure you know about all the latest updates to the apps you use.",
+      "language": "Swift",
+      "topics": [
+        "app",
+        "cocoa",
+        "macos",
+        "swift",
+        "updater"
+      ],
+      "stars": 4888,
+      "stars_per_day": 1.36,
+      "age_days": 3596,
+      "last_push_days": 1,
+      "contributors": 92,
+      "releases": 32,
+      "commits": 1308,
+      "has_tests": true,
+      "has_ci": true,
+      "has_license": true,
+      "maturity": "proven",
+      "url": "https://github.com/mangerlahn/Latest",
+      "needs": [
+        "pitch",
+        "platforms",
+        "categories",
+        "traits",
+        "install",
+        "get_url"
+      ]
+    },
     {
       "kind": "cli",
       "repo": "made-in-common/taze",
@@ -16,8 +50,8 @@
       ],
       "stars": 4316,
       "stars_per_day": 1.84,
-      "age_days": 2349,
-      "last_push_days": 5,
+      "age_days": 2350,
+      "last_push_days": 6,
       "contributors": 88,
       "releases": 100,
       "commits": 517,

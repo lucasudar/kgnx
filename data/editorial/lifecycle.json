@@ -280,10 +280,10 @@
     "generation": 1
   },
   "excalidash": {
-    "status": "active",
+    "status": "archived",
     "published_at": "2026-11-27T13:58:28+00:00",
     "active_until": "2026-12-27T13:58:28+00:00",
-    "archived_at": null,
+    "archived_at": "2026-12-28T13:18:28+00:00",
     "generation": 1
   },
   "eza": {
@@ -473,6 +473,13 @@
     "published_at": "2026-10-07T11:08:16+00:00",
     "active_until": "2026-11-06T11:08:16+00:00",
     "archived_at": "2026-11-06T12:11:46+00:00",
+    "generation": 1
+  },
+  "latest": {
+    "status": "active",
+    "published_at": "2026-12-28T13:18:28+00:00",
+    "active_until": "2027-01-27T13:18:28+00:00",
+    "archived_at": null,
     "generation": 1
   },
   "lazydocker": {
@@ -896,10 +903,10 @@
     "generation": 1
   },
   "tubehaus": {
-    "status": "active",
+    "status": "archived",
     "published_at": "2026-11-28T13:10:13+00:00",
     "active_until": "2026-12-28T13:10:13+00:00",
-    "archived_at": null,
+    "archived_at": "2026-12-28T13:18:28+00:00",
     "generation": 1
   },
   "tugtainer": {
