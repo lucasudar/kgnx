@@ -2126,5 +2126,30 @@
     "automated": true,
     "selected_at": "2026-12-28T13:18:28+00:00",
     "selection_reason": "proven · updated 1d ago · 92 contributors · 32 releases"
+  },
+  {
+    "slug": "dockflare",
+    "name": "DockFlare",
+    "repo": "ChrispyBacon-dev/DockFlare",
+    "kind": "service",
+    "pitch": "DockFlare: Automate Cloudflare Tunnels with Docker Labels",
+    "platforms": [
+      "Self-hosted",
+      "Docker"
+    ],
+    "categories": [
+      "Automation",
+      "Developer tools",
+      "Networking"
+    ],
+    "traits": [
+      "Open source",
+      "Actively maintained",
+      "Tests + CI"
+    ],
+    "get_url": "https://github.com/ChrispyBacon-dev/DockFlare",
+    "automated": true,
+    "selected_at": "2026-12-29T12:43:48+00:00",
+    "selection_reason": "proven · updated 1d ago · 8 contributors · 41 releases"
   }
 ]
