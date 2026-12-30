@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T12:43:47+00:00",
+  "generated_at": "2026-12-30T11:58:26+00:00",
   "screened": 112,
-  "published_already": 149,
+  "published_already": 150,
   "proposals": [
     {
       "kind": "cli",
@@ -16,8 +16,8 @@
       ],
       "stars": 4316,
       "stars_per_day": 1.84,
-      "age_days": 2351,
-      "last_push_days": 7,
+      "age_days": 2352,
+      "last_push_days": 8,
       "contributors": 88,
       "releases": 100,
       "commits": 517,
@@ -26,43 +26,6 @@
       "has_license": true,
       "maturity": "proven",
       "url": "https://github.com/made-in-common/taze",
-      "needs": [
-        "pitch",
-        "platforms",
-        "categories",
-        "traits",
-        "install",
-        "get_url"
-      ]
-    },
-    {
-      "kind": "service",
-      "repo": "ChrispyBacon-dev/DockFlare",
-      "suggested_slug": "dockflare",
-      "upstream_description": "DockFlare: Automate Cloudflare Tunnels with Docker Labels",
-      "language": "Python",
-      "topics": [
-        "api-integration",
-        "automation",
-        "cloudflare",
-        "cloudflare-access",
-        "cloudflare-dns",
-        "cloudflare-tunnel",
-        "cloudflared",
-        "dns"
-      ],
-      "stars": 2525,
-      "stars_per_day": 4.03,
-      "age_days": 626,
-      "last_push_days": 1,
-      "contributors": 8,
-      "releases": 41,
-      "commits": 1200,
-      "has_tests": true,
-      "has_ci": true,
-      "has_license": true,
-      "maturity": "proven",
-      "url": "https://github.com/ChrispyBacon-dev/DockFlare",
       "needs": [
         "pitch",
         "platforms",
