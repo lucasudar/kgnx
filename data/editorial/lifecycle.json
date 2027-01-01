@@ -637,10 +637,10 @@
     "generation": 1
   },
   "omnilogue": {
-    "status": "active",
+    "status": "archived",
     "published_at": "2026-12-01T22:46:43+00:00",
     "active_until": "2026-12-31T22:46:43+00:00",
-    "archived_at": null,
+    "archived_at": "2027-01-01T12:55:17+00:00",
     "generation": 1
   },
   "omniwm": {
