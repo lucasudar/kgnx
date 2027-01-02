@@ -2151,5 +2151,30 @@
     "automated": true,
     "selected_at": "2026-12-29T12:43:48+00:00",
     "selection_reason": "proven · updated 1d ago · 8 contributors · 41 releases"
+  },
+  {
+    "slug": "octop",
+    "name": "Octop",
+    "repo": "TencentCloud/Octop",
+    "kind": "service",
+    "pitch": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
+    "platforms": [
+      "Self-hosted",
+      "Docker"
+    ],
+    "categories": [
+      "AI",
+      "Privacy",
+      "Self-hosted"
+    ],
+    "traits": [
+      "Open source",
+      "Actively maintained",
+      "Tests + CI"
+    ],
+    "get_url": "https://github.com/TencentCloud/Octop",
+    "automated": true,
+    "selected_at": "2027-01-02T11:34:56+00:00",
+    "selection_reason": "proven · updated 1d ago · 88 contributors · 29 releases"
   }
 ]

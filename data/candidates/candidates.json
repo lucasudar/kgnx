@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T12:55:16+00:00",
-  "screened": 111,
+  "generated_at": "2027-01-02T11:34:56+00:00",
+  "screened": 112,
   "published_already": 150,
   "proposals": [
     {
@@ -16,8 +16,8 @@
       ],
       "stars": 4317,
       "stars_per_day": 1.83,
-      "age_days": 2354,
-      "last_push_days": 10,
+      "age_days": 2355,
+      "last_push_days": 11,
       "contributors": 88,
       "releases": 100,
       "commits": 517,
@@ -26,6 +26,43 @@
       "has_license": true,
       "maturity": "proven",
       "url": "https://github.com/made-in-common/taze",
+      "needs": [
+        "pitch",
+        "platforms",
+        "categories",
+        "traits",
+        "install",
+        "get_url"
+      ]
+    },
+    {
+      "kind": "service",
+      "repo": "TencentCloud/Octop",
+      "suggested_slug": "octop",
+      "upstream_description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agent-memory",
+        "agentic-ai",
+        "docker",
+        "harness",
+        "knowledge-base",
+        "local-first",
+        "long-term-memory"
+      ],
+      "stars": 14169,
+      "stars_per_day": 80.05,
+      "age_days": 177,
+      "last_push_days": 1,
+      "contributors": 88,
+      "releases": 29,
+      "commits": 1433,
+      "has_tests": true,
+      "has_ci": true,
+      "has_license": true,
+      "maturity": "proven",
+      "url": "https://github.com/TencentCloud/Octop",
       "needs": [
         "pitch",
         "platforms",
